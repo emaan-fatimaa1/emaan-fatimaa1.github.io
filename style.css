@@ -864,10 +864,16 @@ section {
         gap: 20px;
     }
 
+    .experience-icon {
+        display: none;
+    }
+
     .experience-content h3 {
         font-size: 19px;
     }
 
+    /* baqi existing CSS same rehne do */
+}
     .hero-buttons {
         gap: 12px;
     }
