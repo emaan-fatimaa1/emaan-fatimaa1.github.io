@@ -858,22 +858,48 @@ section {
 
 @media (max-width: 600px) {
 
+    .experience-container {
+        width: 100%;
+        padding: 0 5px;
+    }
+
     .experience-card {
-        padding: 28px 22px;
-        flex-direction: column;
-        gap: 20px;
+        display: block;
+        padding: 25px 20px;
+        width: 100%;
     }
 
     .experience-icon {
         display: none;
     }
 
-    .experience-content h3 {
-        font-size: 19px;
+    .experience-content {
+        width: 100%;
     }
 
-    /* baqi existing CSS same rehne do */
-}
+    .experience-duration {
+        margin-bottom: 15px;
+    }
+
+    .experience-content h3 {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .experience-content h4 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .experience-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .experience-content .project-tags {
+        gap: 8px;
+    }
+
     .hero-buttons {
         gap: 12px;
     }
