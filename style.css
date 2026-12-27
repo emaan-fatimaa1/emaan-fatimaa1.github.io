@@ -917,3 +917,8 @@ section {
     margin: 0 0 18px;
 }
 
+nav ul li a.active {
+    color: var(--primary);
+    font-weight: 700;
+}
+
